@@ -760,6 +760,7 @@ line:		CHARSET '{' charset_flags '}' {}
 			 * the sandbox is in place */
 			if (access($3, R_OK) == 0)
 			    permit_file_ro($3);
+			cdrom_img_config($3);
 			c_printf("CONF: cdrom MSCD000%d on %s\n", which+1 ,$3);
 			which++;
 		    }
